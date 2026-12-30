@@ -132,7 +132,7 @@ a column chart of burnout by job level, a department table, and slicers for <b>D
 </p>
 
 <p align="center">
-  <img src="images/1_executive_overview.png" width="900" alt="Executive Overview dashboard">
+  <img src="https://github.com/Sneha-AT12/workforce-productivity-burnout-analysis/blob/main/Images/Screenshot%202026-04-16%20190619.png?raw=true" width="900" alt="Executive Overview dashboard">
 </p>
 <p align="center"><i>Page 1: Executive Overview.</i></p>
 
