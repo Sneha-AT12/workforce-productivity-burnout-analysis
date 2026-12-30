@@ -147,7 +147,7 @@ and breaks burnout down by employee persona. Slicers cover <b>Department</b>, <b
 </p>
 
 <p align="center">
-  <img src="images/2_risk_drivers.png" width="900" alt="Risk Drivers dashboard">
+  <img src="https://github.com/Sneha-AT12/workforce-productivity-burnout-analysis/blob/main/Images/Screenshot%202026-04-16%20190652.png?raw=true" width="900" alt="Risk Drivers dashboard">
 </p>
 <p align="center"><i>Page 2: Risk Drivers.</i></p>
 
